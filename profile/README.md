@@ -16,7 +16,7 @@ Technology R&D and open-source engineering from Penang, Malaysia — building ha
   <tbody>
     <tr>
       <td align="center"><b>Platform</b></td>
-      <td><a href="https://github.com/Island-Machines/isla-studio"><b>isla-studio</b></a><br>Teach legged robots to stand, walk, and recover in MuJoCo simulation, test hardware designs in physics, and run trained controllers on real robots. Includes Luma-1.</td>
+      <td><a href="https://github.com/Island-Machines/island-studio"><b>island-studio</b></a><br>Desktop app to learn robotics: program a humanoid with blocks or Python, watch it walk in a physics simulator, and connect the real robot.</td>
     </tr>
     <tr>
       <td rowspan="2" align="center"><b>Actuators</b></td>
