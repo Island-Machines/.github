@@ -16,7 +16,7 @@ Technology R&D and open-source engineering from Penang, Malaysia — building ha
   <tbody>
     <tr>
       <td align="center"><b>Platform</b></td>
-      <td><a href="https://github.com/Island-Machines/island-studio"><b>island-studio</b></a><br>Desktop app to learn robotics: program a humanoid with blocks or Python, watch it walk in a physics simulator, and connect the real robot.</td>
+      <td><a href="https://github.com/Island-Machines/island-studio"><b>island-studio</b></a><br>Desktop app to program any board or robot with blocks or code, from an Arduino to a walking humanoid, and try it in the simulator first.</td>
     </tr>
     <tr>
       <td rowspan="2" align="center"><b>Actuators</b></td>
