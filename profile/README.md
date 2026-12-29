@@ -31,3 +31,11 @@ Technology R&D and open-source engineering from Penang, Malaysia — building ha
     </tr>
   </tbody>
 </table>
+
+## Brand use
+
+Island Machines™, Luma-1™ and Island Studio™ identify our team and its products. We welcome independent builds, commercial projects and forks. Please identify the maker and use your own branding so people know who built and supports your version.
+
+You can name our products to give credit, discuss them or describe genuine compatibility. For example, “Gripper by Acme, compatible with Luma-1” tells buyers who made it. Please avoid using our logo, names or words like “official” or “certified” in a way that falsely suggests we made, approved or support your product.
+
+These guidelines leave lawful references and each project's license unchanged. Keep the original copyright and permission notices when sharing copies or substantial portions of MIT-licensed software. You can find our published projects in the repositories above.
