@@ -1,6 +1,6 @@
-<p><img src="https://github.com/Island-Machines/.github/raw/main/profile/banner.png" alt="Island Machines — technology, robotics and open-source engineering from Penang, Malaysia" width="100%"></p>
+<p><img src="https://github.com/Island-Machines/.github/raw/main/profile/banner.png" alt="Island Machines — technology, robotics and open-source engineering" width="100%"></p>
 
-**Island Machines** is a research and engineering team from Penang, Malaysia. We design hardware, develop control software and build autonomous systems.
+**Island Machines** is a research and engineering team. We design hardware, develop control software and build autonomous systems.
 
 We share our open-source projects here, along with CAD files, build notes and test data. You can use the tools independently, adapt a design or repeat a test on your own bench.
 
