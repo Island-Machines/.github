@@ -1,8 +1,8 @@
-<a href="https://isla-demo.vercel.app"><img src="https://github.com/Island-Machines/.github/raw/main/profile/banner.png" alt="Island Machines — technology, robotics and open-source engineering from Penang, Malaysia. Product 01: Luma-1." width="100%"></a>
+<p><img src="https://github.com/Island-Machines/.github/raw/main/profile/banner.png" alt="Island Machines, Penang, Malaysia. Luma-1, our first humanoid robot." width="100%"></p>
 
-Technology R&D and open-source engineering from Penang, Malaysia — building hardware, simulation software, control tooling, and autonomous systems from the ground up.
+We designed two types of actuators for **Luma-1**, our first humanoid robot. The high-torque Macro drives its legs, and the compact Micro fits inside its arms.
 
-> **[Live Luma-1 showcase](https://isla-demo.vercel.app)** — steer Luma-1 in your browser (MuJoCo WebAssembly, read-only).
+[Install Island Studio](https://github.com/Island-Machines/island-studio#install) and [program the robot to walk in a square](https://github.com/Island-Machines/island-studio/blob/main/docs/tutorial.md). All you need is a computer.
 
 ## Open-source repositories
 
@@ -10,27 +10,29 @@ Technology R&D and open-source engineering from Penang, Malaysia — building ha
   <thead>
     <tr>
       <th>Category</th>
-      <th>Repository</th>
+      <th>Project</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center"><b>Platform</b></td>
-      <td><a href="https://github.com/Island-Machines/island-studio"><b>island-studio</b></a><br>Desktop app to program Luma-1 with blocks or Python, and try it in the simulator first.</td>
+      <td><a href="https://github.com/Island-Machines/island-studio"><b>Island Studio</b></a><br>Write Python or snap blocks together and watch the code change. You can also <a href="https://github.com/Island-Machines/island-studio/blob/main/docs/add-ons.md">build your own blocks and worlds</a>.</td>
     </tr>
     <tr>
       <td rowspan="2" align="center"><b>Actuators</b></td>
-      <td><a href="https://github.com/Island-Machines/macro-actuator"><b>macro-actuator</b></a><br>High-torque 36:1 cycloidal actuator for heavy robot joints, with inline current-sensing FOC control (CAD, BOM, and build journal).</td>
+      <td><a href="https://github.com/Island-Machines/macro-actuator"><b>Macro</b></a><br>Explore the cycloidal drive’s <a href="https://github.com/Island-Machines/macro-actuator/blob/main/Macro%20Actuator%201-36.step">CAD assembly</a>, <a href="https://github.com/Island-Machines/macro-actuator/blob/main/BOM.csv">parts list</a>, <a href="https://github.com/Island-Machines/macro-actuator/blob/main/JOURNAL.md">build journal</a> and <a href="https://github.com/Island-Machines/macro-actuator#bench-performance">bench results</a>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/Island-Machines/micro-actuator"><b>micro-actuator</b></a><br>Compact, medium-torque two-stage planetary actuator with SimpleFOC control and magnetic encoder feedback (CAD).</td>
+      <td><a href="https://github.com/Island-Machines/micro-actuator"><b>Micro</b></a><br>Inspect the two-stage planetary gearbox in the <a href="https://github.com/Island-Machines/micro-actuator/blob/main/Micro%20Actuator%201-50.step">CAD assembly</a> and review the <a href="https://github.com/Island-Machines/micro-actuator#bench-performance">low-current bench results</a>.</td>
     </tr>
     <tr>
       <td align="center"><b>Tooling</b></td>
-      <td><a href="https://github.com/Island-Machines/foc-actuator-bench"><b>foc-actuator-bench</b></a><br>Desktop bench-testing app to measure real actuator torque, speed, friction, and thermal limits on ODrive or SimpleFOC boards, and export models for simulation.</td>
+      <td><a href="https://github.com/Island-Machines/foc-actuator-bench"><b>FOC Actuator Bench</b></a><br>Measure torque, speed and friction with ODrive or SimpleFOC, then <a href="https://github.com/Island-Machines/foc-actuator-bench/blob/main/docs/simulation-model.md">export an actuator model</a>. You can <a href="https://github.com/Island-Machines/foc-actuator-bench#install-and-start">try it without hardware</a>.</td>
     </tr>
   </tbody>
 </table>
+
+The CAD files cover both actuators. We haven’t released the complete robot design yet.
 
 ## Brand use
 
